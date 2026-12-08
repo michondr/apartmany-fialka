@@ -1,134 +1,544 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Apartmány Fialka | Kašperské Hory</title>
+  <title>Apartmány Fialka — útulné ubytování v Kašperských Horách na Šumavě</title>
+  <meta name="description" content="Dva apartmány v Kašperských Horách na Šumavě. Plně vybavená kuchyně, Wi-Fi zdarma, pár minut od hradu Kašperk a sjezdovky.">
+  <link rel="canonical" href="https://apartmany-fialka.vercel.app/">
+  <meta name="theme-color" content="#F7F5FA">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Apartmány Fialka">
+  <meta property="og:title" content="Apartmány Fialka — útulné ubytování v srdci Šumavy">
+  <meta property="og:description" content="Dva apartmány v Kašperských Horách. Plně vybavená kuchyně, Wi-Fi zdarma, blízko hradu Kašperk a sjezdovky.">
+  <meta property="og:url" content="https://apartmany-fialka.vercel.app/">
+  <meta property="og:image" content="https://apartmany-fialka.vercel.app/img/web/og-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="img/20251228_103353.jpg" fetchpriority="high">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
-  <meta name="description" content="Útulné ubytování v srdci Šumavy">
+  <link rel="preload" as="image" href="img/web/hero-1100.jpg"
+        imagesrcset="img/web/hero-700.jpg 700w, img/web/hero-1100.jpg 1100w, img/web/hero-1500.jpg 1500w"
+        imagesizes="(max-width: 900px) 100vw, 50vw">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Karla:wght@300..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Apartmány Fialka",
+    "description": "Dva apartmány v Kašperských Horách na Šumavě s plně vybavenou kuchyní, koupelnou a ložnicí.",
+    "url": "https://apartmany-fialka.vercel.app/",
+    "image": "https://apartmany-fialka.vercel.app/img/web/og-1200x630.jpg",
+    "email": "apartmanyfialka@volny.cz",
+    "telephone": "+420723215859",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Na Prádle",
+      "postalCode": "341 92",
+      "addressLocality": "Kašperské Hory",
+      "addressRegion": "Plzeňský kraj",
+      "addressCountry": "CZ"
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Wi-Fi zdarma", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Plně vybavená kuchyně", "value": true }
+    ],
+    "sameAs": ["https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"]
+  }
+  </script>
 </head>
 <body class="lang-cs">
-<nav role="navigation">
-  <div class="container">
-    <div class="logo">Apartmány <span>Fialka</span></div>
-    <div class="nav-links">
-      <a href="#about" class="cs">O nás</a>
-      <a href="#about" class="en">About</a>
-      <a href="#gallery" class="cs">Galerie</a>
-      <a href="#gallery" class="en">Gallery</a>
-      <a href="#location" class="cs">Lokalita</a>
-      <a href="#location" class="en">Location</a>
-      <a href="#contact" class="cs">Kontakt</a>
-      <a href="#contact" class="en">Contact</a>
-      <button id="lang-switch">EN / CZ</button>
-    </div>
-  </div>
-</nav>
 
-<header class="hero" role="banner" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('img/20251228_103353.jpg');">
-  <div class="hero-content" role="main">
-    <h1 class="cs">Útulné ubytování v srdci Šumavy</h1>
-    <h1 class="en">Cozy Stay in the Heart of Šumava</h1>
-    <p class="cs">Objevte krásu Kašperských Hor a relaxujte v našem apartmánu.</p>
-    <p class="en">Discover the beauty of Kašperské Hory and relax in our apartment.</p>
-    <a href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html" target="_blank" class="btn cs">Rezervovat</a>
-    <a href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html" target="_blank" class="btn en">Book Now</a>
+<a class="skip" href="#main"><span class="cs">Přeskočit na obsah</span><span class="en" lang="en">Skip to content</span></a>
+
+<header class="site-head" id="site-head">
+  <div class="shell head-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <g fill="currentColor">
+          <ellipse cx="16" cy="9.4" rx="4.65" ry="7"/>
+          <ellipse cx="16" cy="9.4" rx="4.65" ry="7" transform="rotate(72 16 16)"/>
+          <ellipse cx="16" cy="9.4" rx="4.65" ry="7" transform="rotate(144 16 16)"/>
+          <ellipse cx="16" cy="9.4" rx="4.65" ry="7" transform="rotate(216 16 16)"/>
+          <ellipse cx="16" cy="9.4" rx="4.65" ry="7" transform="rotate(288 16 16)"/>
+        </g>
+        <circle cx="16" cy="16" r="2.1" fill="#F7F5FA"/>
+      </svg>
+      <span class="brand-name">Apartmány <span class="brand-accent">Fialka</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Hlavní navigace" data-label-cs="Hlavní navigace" data-label-en="Main navigation">
+      <a class="nav-link" href="#about"><span class="cs">O nás</span><span class="en" lang="en">About</span></a>
+      <a class="nav-link" href="#gallery"><span class="cs">Galerie</span><span class="en" lang="en">Gallery</span></a>
+      <a class="nav-link" href="#location"><span class="cs">Lokalita</span><span class="en" lang="en">Location</span></a>
+      <a class="nav-link" href="#contact"><span class="cs">Kontakt</span><span class="en" lang="en">Contact</span></a>
+    </nav>
+
+    <div class="head-tools">
+      <div class="lang" role="group" aria-label="Jazyk / Language">
+        <button type="button" class="lang-btn" data-lang="cs" aria-pressed="true">CZ</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--sm head-cta" href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+         target="_blank" rel="noopener"
+         data-booking-href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+         data-booking-href-en="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html?lang=en">
+        <span class="cs">Rezervovat</span><span class="en" lang="en">Book</span>
+        <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Otevřít menu / Open menu">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<section id="about" class="container section">
-  <div class="grid">
-    <div class="text">
-      <h2 class="cs">Váš domov na horách</h2>
-      <h2 class="en">Your Home in the Mountains</h2>
-      <p class="cs">Apartmán Fialka nabízí komfortní ubytování s plně vybavenou kuchyní, koupelnou a útulnou ložnicí. Ideální pro rodinnou dovolenou nebo romantický víkend.</p>
-      <p class="en">Apartment Fialka offers comfortable accommodation with a fully equipped kitchen, bathroom, and a cozy bedroom. Perfect for family vacations or a romantic weekend.</p>
-      <ul class="features cs">
-        <li>Dva aparmány</li>
-        <li>Kapacita až 4 osoby (v jednom aparmánu)</li>
-        <li>Plně vybavená kuchyně</li>
-        <li>Wi-Fi zdarma</li>
-        <li>Blízko sjezdovky a hradu Kašperk</li>
-      </ul>
-      <ul class="features en">
-        <li>Two appartments</li>
-        <li>Capacity up to 4 people (in one appartment)</li>
-        <li>Fully equipped kitchen</li>
-        <li>Free Wi-Fi</li>
-        <li>Close to ski slope and Kašperk Castle</li>
-      </ul>
+<div class="drawer" id="drawer" inert>
+  <nav class="drawer-nav" aria-label="Menu">
+    <a href="#about"><span class="cs">O nás</span><span class="en" lang="en">About</span></a>
+    <a href="#gallery"><span class="cs">Galerie</span><span class="en" lang="en">Gallery</span></a>
+    <a href="#location"><span class="cs">Lokalita</span><span class="en" lang="en">Location</span></a>
+    <a href="#contact"><span class="cs">Kontakt</span><span class="en" lang="en">Contact</span></a>
+  </nav>
+  <a class="btn drawer-cta" href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+     target="_blank" rel="noopener"
+     data-booking-href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+     data-booking-href-en="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html?lang=en">
+    <span class="cs">Rezervovat na Booking.com</span><span class="en" lang="en">Book on Booking.com</span>
+  </a>
+  <p class="drawer-meta">apartmanyfialka@volny.cz · +420 723 215 859</p>
+</div>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <h1 class="hero-title">
+        <span class="line"><span class="line-in"><span class="cs">Útulné ubytování</span><span class="en" lang="en">Cozy stay</span></span></span>
+        <span class="line"><span class="line-in"><span class="cs">v srdci Šumavy</span><span class="en" lang="en">in the heart of Šumava</span></span></span>
+      </h1>
+      <p class="hero-lead">
+        <span class="cs">Objevte krásu Kašperských Hor a relaxujte v našem apartmánu.</span>
+        <span class="en" lang="en">Discover the beauty of Kašperské Hory and relax in our apartment.</span>
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+           target="_blank" rel="noopener"
+           data-booking-href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+           data-booking-href-en="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html?lang=en">
+          <span class="cs">Rezervovat</span><span class="en" lang="en">Book now</span>
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+        <a class="link-quiet" href="#gallery">
+          <span class="cs">Prohlédnout fotografie</span><span class="en" lang="en">See the photos</span>
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+      </div>
+      <p class="hero-note">
+        <span class="cs">Rezervace probíhá přes Booking.com</span><span class="en" lang="en">Booking is handled through Booking.com</span>
+      </p>
     </div>
-    <div class="image">
-      <img src="img/20251228_103248.jpg" alt="Interiér apartmánu">
+
+    <div class="hero-photo">
+      <img src="img/web/hero-1100.jpg"
+           srcset="img/web/hero-700.jpg 700w, img/web/hero-1100.jpg 1100w, img/web/hero-1500.jpg 1500w"
+           sizes="(max-width: 900px) 100vw, 50vw"
+           width="1100" height="1375" fetchpriority="high" decoding="async"
+           data-alt-cs="Ložnice apartmánu Fialka s fialkovým povlečením a dřevěným obložením stropu"
+           data-alt-en="Bedroom at Apartmány Fialka with violet bedding and a wood-panelled ceiling"
+           alt="Ložnice apartmánu Fialka s fialkovým povlečením a dřevěným obložením stropu">
     </div>
-  </div>
-</section>
 
-<section id="gallery" class="bg-light section">
-  <div class="container">
-    <h2 class="text-center cs">Prohlédněte si naše apartmány</h2>
-    <h2 class="text-center en">Explore Our Apartments</h2>
-    <div class="gallery-grid">
-      <img src="img/20251228_092512.jpg" alt="Bedroom">
-      <img src="img/20251228_092552.jpg" alt="Bedroom">
-      <img src="img/20251228_093005.jpg" alt="Bedroom">
+    <ul class="hero-facts">
+      <li>Kašperské Hory</li>
+      <li><span class="cs">2 apartmány</span><span class="en" lang="en">2 apartments</span></li>
+      <li><span class="cs">až 4 osoby</span><span class="en" lang="en">up to 4 guests</span></li>
+      <li><span class="cs">Wi-Fi zdarma</span><span class="en" lang="en">Free Wi-Fi</span></li>
+    </ul>
+  </section>
 
-      <img src="img/20251228_094240.jpg" alt="Kitchen">
-      <img src="img/20251228_094912.jpg" alt="Kitchen">
-      <img src="img/20251228_094218.jpg" alt="Living room">
+  <section class="section about" id="about" aria-labelledby="h-about">
+    <div class="shell about-grid">
+      <div class="about-copy">
+        <h2 id="h-about"><span class="cs">Váš domov na horách</span><span class="en" lang="en">Your Home in the Mountains</span></h2>
+        <p>
+          <span class="cs">Apartmán Fialka nabízí komfortní ubytování s plně vybavenou kuchyní, koupelnou a útulnou ložnicí. Ideální pro rodinnou dovolenou nebo romantický víkend.</span>
+          <span class="en" lang="en">Apartment Fialka offers comfortable accommodation with a fully equipped kitchen, bathroom, and a cozy bedroom. Perfect for family vacations or a romantic weekend.</span>
+        </p>
+        <ul class="spec">
+          <li><span class="cs">Dva apartmány</span><span class="en" lang="en">Two apartments</span></li>
+          <li><span class="cs">Kapacita až 4 osoby (v jednom apartmánu)</span><span class="en" lang="en">Up to 4 guests (per apartment)</span></li>
+          <li><span class="cs">Plně vybavená kuchyně</span><span class="en" lang="en">Fully equipped kitchen</span></li>
+          <li><span class="cs">Wi-Fi zdarma</span><span class="en" lang="en">Free Wi-Fi</span></li>
+          <li><span class="cs">Blízko sjezdovky a hradu Kašperk</span><span class="en" lang="en">Close to the ski slope and Kašperk Castle</span></li>
+        </ul>
+      </div>
 
-      <img src="img/20251228_094435.jpg" alt="Kitchen">
-      <img src="img/20251228_094456.jpg" alt="Kitchen">
-      <img src="img/20251228_094605.jpg" alt="Living room">
-
-      <img src="img/20251229_112105.jpg" alt="Kašperk Castle View">
-      <img src="img/20251228_103248.jpg" alt="Winter surroundings">
-      <img src="img/20251228_094402.jpg" alt="Slope">
+      <div class="about-photos">
+        <figure class="stack-photo">
+          <img src="img/web/about-1000.jpg" srcset="img/web/about-640.jpg 640w, img/web/about-1000.jpg 1000w"
+               sizes="(max-width: 900px) 100vw, 40vw" width="1000" height="1250" loading="lazy" decoding="async"
+               data-alt-cs="Obývací pokoj s pohovkou, jídelním stolem a okny do zasněžené zahrady"
+               data-alt-en="Living room with a sofa, dining table and windows onto the snowy garden"
+               alt="Obývací pokoj s pohovkou, jídelním stolem a okny do zasněžené zahrady">
+          <figcaption><span class="cs">Obývací pokoj</span><span class="en" lang="en">Living room</span></figcaption>
+        </figure>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="location" class="section pb-0">
-  <div class="container text-center mb-4">
-    <h2 class="cs">Kde nás najdete</h2>
-    <h2 class="en">Where to find us</h2>
-    <p class="cs">Hrad Kašperk je od nás jen pár minut chůze lesem a sjezdovka je hned za rohem.</p>
-    <p class="en">Kašperk Castle is just a few minutes walk through the forest and the ski slope is right around the corner.</p>
-  </div>
-  <div class="map-full">
-    <iframe title="map" src="https://maps.google.com/maps?output=embed&amp;q=apartmány fialka kašperské hory&amp;t=m" width="100%" height="450" style="border:0; display: block;" allowfullscreen="" loading="lazy"></iframe>
-  </div>
-</section>
+  <section class="section gallery" id="gallery" aria-labelledby="h-gallery">
+    <div class="shell">
+      <div class="gallery-head">
+        <h2 id="h-gallery"><span class="cs">Prohlédněte si naše apartmány</span><span class="en" lang="en">Explore Our Apartments</span></h2>
+        <p class="gallery-count"><span class="cs">14 fotografií</span><span class="en" lang="en">14 photos</span></p>
+      </div>
 
-<footer id="contact" role="contentinfo">
-  <div class="container text-center">
-    <h2 class="cs">Kontaktujte nás</h2>
-    <h2 class="en">Contact Us</h2>
-    <p>Email: apartmanyfialka@volny.cz</p>
-    <p>Tel: +420 723 215 859</p>
-    <p class="cs">Kašperské Hory, Šumava</p>
-    <p class="en">Kašperské Hory, Šumava Mountains</p>
-    <div class="footer-bottom">
-      &copy; 2025 Apartmány Fialka
+      <div class="gallery-rows" id="gallery-rows">
+
+        <!-- sleep / live -->
+        <div class="g-row g-row--a">
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_092512-1200.jpg"
+                         data-full="img/web/20251228_092512-1200.jpg"
+                         data-caption-cs="Ložnice" data-caption-en="Bedroom"
+                         aria-label="Zvětšit: Ložnice">
+                        <img src="img/web/20251228_092512-880.jpg"
+                             srcset="img/web/20251228_092512-480.jpg 480w, img/web/20251228_092512-880.jpg 880w, img/web/20251228_092512-1200.jpg 1200w"
+                             sizes="(max-width: 760px) 50vw, 580px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Ložnice s manželskou postelí a fialkovým povlečením" data-alt-en="Bedroom with a double bed and violet bedding"
+                             alt="Ložnice s manželskou postelí a fialkovým povlečením">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Ložnice</span><span class="en" lang="en">Bedroom</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_094218-1200.jpg"
+                         data-full="img/web/20251228_094218-1200.jpg"
+                         data-caption-cs="Obývací pokoj" data-caption-en="Living room"
+                         aria-label="Zvětšit: Obývací pokoj">
+                        <img src="img/web/20251228_094218-880.jpg"
+                             srcset="img/web/20251228_094218-480.jpg 480w, img/web/20251228_094218-880.jpg 880w, img/web/20251228_094218-1200.jpg 1200w"
+                             sizes="(max-width: 760px) 50vw, 420px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Obývací pokoj s pohovkou a jídelním koutem" data-alt-en="Living room with a sofa and dining corner"
+                             alt="Obývací pokoj s pohovkou a jídelním koutem">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Obývací pokoj</span><span class="en" lang="en">Living room</span></figcaption>
+                    </figure>
+        </div>
+        <!-- kitchen, dining, bedroom -->
+        <div class="g-row g-row--b">
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_094912-1200.jpg"
+                         data-full="img/web/20251228_094912-1200.jpg"
+                         data-caption-cs="Kuchyně" data-caption-en="Kitchen"
+                         aria-label="Zvětšit: Kuchyně">
+                        <img src="img/web/20251228_094912-880.jpg"
+                             srcset="img/web/20251228_094912-480.jpg 480w, img/web/20251228_094912-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 380px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Kuchyně s jídelním stolem a kuchyňskou linkou" data-alt-en="Kitchen with a dining table and kitchen units"
+                             alt="Kuchyně s jídelním stolem a kuchyňskou linkou">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Kuchyně</span><span class="en" lang="en">Kitchen</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_094240-1200.jpg"
+                         data-full="img/web/20251228_094240-1200.jpg"
+                         data-caption-cs="Jídelna" data-caption-en="Dining area"
+                         aria-label="Zvětšit: Jídelna">
+                        <img src="img/web/20251228_094240-880.jpg"
+                             srcset="img/web/20251228_094240-480.jpg 480w, img/web/20251228_094240-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 380px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Jídelní stůl se židlemi a televizí v podkrovní místnosti" data-alt-en="Dining table with chairs and a television in the attic room"
+                             alt="Jídelní stůl se židlemi a televizí v podkrovní místnosti">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Jídelna</span><span class="en" lang="en">Dining area</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_092750-1200.jpg"
+                         data-full="img/web/20251228_092750-1200.jpg"
+                         data-caption-cs="Ložnice" data-caption-en="Bedroom"
+                         aria-label="Zvětšit: Ložnice">
+                        <img src="img/web/20251228_092750-880.jpg"
+                             srcset="img/web/20251228_092750-480.jpg 480w, img/web/20251228_092750-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 380px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Ložnice se třemi lůžky a fialkovými povlečeními" data-alt-en="Bedroom with three beds and violet bedding"
+                             alt="Ložnice se třemi lůžky a fialkovými povlečeními">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Ložnice</span><span class="en" lang="en">Bedroom</span></figcaption>
+                    </figure>
+        </div>
+        <!-- place -->
+        <div class="g-row g-row--c">
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251229_112105-1200.jpg"
+                         data-full="img/web/20251229_112105-1200.jpg"
+                         data-caption-cs="Hrad Kašperk" data-caption-en="Kašperk Castle"
+                         aria-label="Zvětšit: Hrad Kašperk">
+                        <img src="img/web/20251229_112105-880.jpg"
+                             srcset="img/web/20251229_112105-480.jpg 480w, img/web/20251229_112105-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 480px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Hrad Kašperk na zalesněném kopci nad zasněženou krajinou" data-alt-en="Kašperk Castle on a wooded hill above a snowy landscape"
+                             alt="Hrad Kašperk na zalesněném kopci nad zasněženou krajinou">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Hrad Kašperk</span><span class="en" lang="en">Kašperk Castle</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_103252-1200.jpg"
+                         data-full="img/web/20251228_103252-1200.jpg"
+                         data-caption-cs="Dům" data-caption-en="The house"
+                         aria-label="Zvětšit: Dům">
+                        <img src="img/web/20251228_103252-880.jpg"
+                             srcset="img/web/20251228_103252-480.jpg 480w, img/web/20251228_103252-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 660px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Dům Apartmánů Fialka se zasněženou střechou v zimním slunci" data-alt-en="The Apartmány Fialka house with a snow-covered roof in winter sun"
+                             alt="Dům Apartmánů Fialka se zasněženou střechou v zimním slunci">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Dům</span><span class="en" lang="en">The house</span></figcaption>
+                    </figure>
+        </div>
+        <!-- window, bedroom -->
+        <div class="g-row g-row--d">
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_094402-1200.jpg"
+                         data-full="img/web/20251228_094402-1200.jpg"
+                         data-caption-cs="Výhled z okna" data-caption-en="View from the window"
+                         aria-label="Zvětšit: Výhled z okna">
+                        <img src="img/web/20251228_094402-880.jpg"
+                             srcset="img/web/20251228_094402-480.jpg 480w, img/web/20251228_094402-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 660px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Zamrzlé okno s výhledem na zasněžené střechy a stromy" data-alt-en="Frosted window looking out at snowy roofs and trees"
+                             alt="Zamrzlé okno s výhledem na zasněžené střechy a stromy">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Výhled z okna</span><span class="en" lang="en">View from the window</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_093005-1200.jpg"
+                         data-full="img/web/20251228_093005-1200.jpg"
+                         data-caption-cs="Ložnice" data-caption-en="Bedroom"
+                         aria-label="Zvětšit: Ložnice">
+                        <img src="img/web/20251228_093005-880.jpg"
+                             srcset="img/web/20251228_093005-480.jpg 480w, img/web/20251228_093005-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 480px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Ložnice se dvěma lůžky pod dřevěným stropem" data-alt-en="Bedroom with two beds under a wooden ceiling"
+                             alt="Ložnice se dvěma lůžky pod dřevěným stropem">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Ložnice</span><span class="en" lang="en">Bedroom</span></figcaption>
+                    </figure>
+        </div>
+        <!-- bathrooms, hallway -->
+        <div class="g-row g-row--e">
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_094456-1200.jpg"
+                         data-full="img/web/20251228_094456-1200.jpg"
+                         data-caption-cs="Koupelna" data-caption-en="Bathroom"
+                         aria-label="Zvětšit: Koupelna">
+                        <img src="img/web/20251228_094456-880.jpg"
+                             srcset="img/web/20251228_094456-480.jpg 480w, img/web/20251228_094456-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 380px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Koupelna s umyvadlem a sprchovým koutem" data-alt-en="Bathroom with a sink and a shower"
+                             alt="Koupelna s umyvadlem a sprchovým koutem">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Koupelna</span><span class="en" lang="en">Bathroom</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_094605-1200.jpg"
+                         data-full="img/web/20251228_094605-1200.jpg"
+                         data-caption-cs="Koupelna se sprchou" data-caption-en="Bathroom with shower"
+                         aria-label="Zvětšit: Koupelna se sprchou">
+                        <img src="img/web/20251228_094605-880.jpg"
+                             srcset="img/web/20251228_094605-480.jpg 480w, img/web/20251228_094605-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 380px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Koupelna s WC a sprchovým koutem" data-alt-en="Bathroom with a toilet and shower"
+                             alt="Koupelna s WC a sprchovým koutem">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Koupelna se sprchou</span><span class="en" lang="en">Bathroom with shower</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_094435-1200.jpg"
+                         data-full="img/web/20251228_094435-1200.jpg"
+                         data-caption-cs="Chodba" data-caption-en="Hallway"
+                         aria-label="Zvětšit: Chodba">
+                        <img src="img/web/20251228_094435-880.jpg"
+                             srcset="img/web/20251228_094435-480.jpg 480w, img/web/20251228_094435-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 380px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Chodba s dveřmi do ložnice a koupelny" data-alt-en="Hallway with doors to the bedroom and bathroom"
+                             alt="Chodba s dveřmi do ložnice a koupelny">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Chodba</span><span class="en" lang="en">Hallway</span></figcaption>
+                    </figure>
+        </div>
+        <!-- surroundings -->
+        <div class="g-row g-row--f">
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251229_150840-1200.jpg"
+                         data-full="img/web/20251229_150840-1200.jpg"
+                         data-caption-cs="Okolí" data-caption-en="Surroundings"
+                         aria-label="Zvětšit: Okolí">
+                        <img src="img/web/20251229_150840-880.jpg"
+                             srcset="img/web/20251229_150840-480.jpg 480w, img/web/20251229_150840-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 580px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Zasněžená louka a domy v Kašperských Horách" data-alt-en="Snowy meadow and houses in Kašperské Hory"
+                             alt="Zasněžená louka a domy v Kašperských Horách">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Okolí</span><span class="en" lang="en">Surroundings</span></figcaption>
+                    </figure>
+          <figure class="shot">
+                      <a class="shot-btn" href="img/web/20251228_103248-1200.jpg"
+                         data-full="img/web/20251228_103248-1200.jpg"
+                         data-caption-cs="Dům a okolí" data-caption-en="The house and surroundings"
+                         aria-label="Zvětšit: Dům a okolí">
+                        <img src="img/web/20251228_103248-880.jpg"
+                             srcset="img/web/20251228_103248-480.jpg 480w, img/web/20251228_103248-880.jpg 880w"
+                             sizes="(max-width: 760px) 50vw, 580px" width="1200" height="900" loading="lazy" decoding="async"
+                             data-alt-cs="Dům Apartmánů Fialka od silnice, zasněžený svah a modrá obloha" data-alt-en="Apartmány Fialka seen from the road, snowy slope and blue sky"
+                             alt="Dům Apartmánů Fialka od silnice, zasněžený svah a modrá obloha">
+                        <span class="shot-hint"><span class="cs">Zvětšit</span><span class="en" lang="en">Enlarge</span></span>
+                      </a>
+                      <figcaption><span class="cs">Dům a okolí</span><span class="en" lang="en">The house and surroundings</span></figcaption>
+                    </figure>
+        </div>
+            </div>
     </div>
+  </section>
+
+  <section class="section location" id="location" aria-labelledby="h-location">
+    <div class="shell location-grid">
+      <div class="location-copy">
+        <h2 id="h-location"><span class="cs">Kde nás najdete</span><span class="en" lang="en">Where to find us</span></h2>
+        <p>
+          <span class="cs">Hrad Kašperk je od nás jen pár minut chůze lesem a sjezdovka je hned za rohem.</span>
+          <span class="en" lang="en">Kašperk Castle is just a few minutes walk through the forest and the ski slope is right around the corner.</span>
+        </p>
+        <p class="address">
+          <span class="cs">Na Prádle, 341 92 Kašperské Hory</span>
+          <span class="en" lang="en">Na Prádle, 341 92 Kašperské Hory, Czechia</span>
+        </p>
+        <ul class="near">
+          <li>
+            <span class="near-name"><span class="cs">Hrad Kašperk</span><span class="en" lang="en">Kašperk Castle</span></span>
+            <span class="near-note"><span class="cs">pár minut chůze lesem</span><span class="en" lang="en">a few minutes through the forest</span></span>
+          </li>
+          <li>
+            <span class="near-name"><span class="cs">Sjezdovka</span><span class="en" lang="en">Ski slope</span></span>
+            <span class="near-note"><span class="cs">hned za rohem</span><span class="en" lang="en">right around the corner</span></span>
+          </li>
+        </ul>
+        <p class="map-links">
+          <a class="link-quiet" href="https://mapy.cz/zakladni?q=apartm%C3%A1ny%20fialka%20ka%C5%A1persk%C3%A9%20hory" target="_blank" rel="noopener">
+            <span class="cs">Otevřít v Mapy.cz</span><span class="en" lang="en">Open in Mapy.cz</span>
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+          <a class="link-quiet" href="https://www.google.com/maps/search/apartm%C3%A1ny+fialka+ka%C5%A1persk%C3%A9+hory" target="_blank" rel="noopener">
+            Google Maps
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </p>
+      </div>
+      <div class="map-frame">
+        <iframe title="Mapa: Apartmány Fialka, Kašperské Hory" data-title-cs="Mapa: Apartmány Fialka, Kašperské Hory" data-title-en="Map: Apartmány Fialka, Kašperské Hory"
+                src="https://maps.google.com/maps?output=embed&amp;q=apartm%C3%A1ny%20fialka%20ka%C5%A1persk%C3%A9%20hory&amp;t=m&amp;z=15"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="h-contact">
+    <div class="shell contact-inner">
+      <h2 id="h-contact"><span class="cs">Kontaktujte nás</span><span class="en" lang="en">Contact Us</span></h2>
+      <p class="contact-lead">
+        <span class="cs">Napište nám, nebo zavolejte.</span><span class="en" lang="en">Drop us a line, or call.</span>
+      </p>
+      <div class="contact-links">
+        <a href="mailto:apartmanyfialka@volny.cz">
+          <span class="contact-label">E-mail</span>
+          <span class="contact-value">apartmanyfialka@volny.cz</span>
+        </a>
+        <a href="tel:+420723215859">
+          <span class="contact-label">Tel</span>
+          <span class="contact-value">+420 723 215 859</span>
+        </a>
+      </div>
+      <a class="btn btn--light" href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+         target="_blank" rel="noopener"
+         data-booking-href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+         data-booking-href-en="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html?lang=en">
+        <span class="cs">Rezervovat</span><span class="en" lang="en">Book now</span>
+        <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+      <p class="contact-note">
+        <span class="cs">Rezervace probíhá přes Booking.com · Kašperské Hory, Šumava</span>
+        <span class="en" lang="en">Booking is handled through Booking.com · Kašperské Hory, Šumava Mountains</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" role="contentinfo">
+  <div class="shell foot-inner">
+    <a class="foot-brand" href="#top">Apartmány Fialka</a>
+    <nav class="foot-nav" aria-label="Patička" data-label-cs="Patička" data-label-en="Footer">
+      <a href="#about"><span class="cs">O nás</span><span class="en" lang="en">About</span></a>
+      <a href="#gallery"><span class="cs">Galerie</span><span class="en" lang="en">Gallery</span></a>
+      <a href="#location"><span class="cs">Lokalita</span><span class="en" lang="en">Location</span></a>
+      <a href="#contact"><span class="cs">Kontakt</span><span class="en" lang="en">Contact</span></a>
+    </nav>
+    <p class="foot-copy">© 2025 Apartmány Fialka</p>
   </div>
 </footer>
 
-<script>
-  const btn = document.getElementById('lang-switch');
-  const body = document.body;
-  btn.onclick = () => {
-    if (body.classList.contains('lang-cs')) {
-      body.classList.replace('lang-cs', 'lang-en');
-    } else {
-      body.classList.replace('lang-en', 'lang-cs');
-    }
-  };
-</script>
+<div class="mobile-bar" id="mobile-bar">
+  <a class="btn mobile-bar-btn" href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+     target="_blank" rel="noopener"
+     data-booking-href="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html"
+     data-booking-href-en="https://www.booking.com/hotel/cz/apartmany-na-pradle-kasperske-hory2.cs.html?lang=en">
+    <span class="cs">Rezervovat</span><span class="en" lang="en">Book now</span>
+    <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+  </a>
+  <a class="mobile-bar-tel" href="tel:+420723215859" aria-label="Zavolat +420 723 215 859">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.2l1.5 3.8-1.9 1.4a12 12 0 0 0 5.9 5.9l1.4-1.9 3.8 1.5v2.2a2.2 2.2 0 0 1-2.4 2.2C10.4 18.2 5.8 13.6 4.4 5.9A2.2 2.2 0 0 1 6.6 3.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  </a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Prohlížeč fotografií" hidden>
+  <button class="lb-close" type="button" aria-label="Zavřít">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  </button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Předchozí fotografie">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  </button>
+  <figure class="lb-figure">
+    <img id="lb-img" src="img/web/20251228_092512-880.jpg" alt="" loading="lazy" decoding="async">
+    <figcaption aria-live="polite">
+      <span id="lb-cap"></span>
+      <span class="lb-count" id="lb-count"></span>
+    </figcaption>
+  </figure>
+  <button class="lb-nav lb-next" type="button" aria-label="Další fotografie">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  </button>
+</div>
+
+<script src="js/main.js" defer></script>
 </body>
 </html>
