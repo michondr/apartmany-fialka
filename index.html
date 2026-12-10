@@ -23,7 +23,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="img/web/hero-1100.jpg"
         imagesrcset="img/web/hero-700.jpg 700w, img/web/hero-1100.jpg 1100w, img/web/hero-1500.jpg 1500w"
-        imagesizes="(max-width: 900px) 100vw, 50vw">
+        imagesizes="(max-width: 900px) 100vw, 50vw"
+        media="(max-aspect-ratio: 199/100)">
+  <link rel="preload" as="image" href="img/web/hero-wide-2000.jpg"
+        imagesrcset="img/web/hero-wide-1200.jpg 1200w, img/web/hero-wide-2000.jpg 2000w, img/web/hero-wide-3200.jpg 3200w"
+        imagesizes="(max-width: 900px) 100vw, 50vw"
+        media="(min-aspect-ratio: 2/1)">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Karla:wght@300..700&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
@@ -148,13 +153,18 @@
     </div>
 
     <div class="hero-photo">
-      <img src="img/web/hero-1100.jpg"
-           srcset="img/web/hero-700.jpg 700w, img/web/hero-1100.jpg 1100w, img/web/hero-1500.jpg 1500w"
-           sizes="(max-width: 900px) 100vw, 50vw"
-           width="1100" height="1375" fetchpriority="high" decoding="async"
-           data-alt-cs="Ložnice apartmánu Fialka s fialkovým povlečením a dřevěným obložením stropu"
-           data-alt-en="Bedroom at Apartmány Fialka with violet bedding and a wood-panelled ceiling"
-           alt="Ložnice apartmánu Fialka s fialkovým povlečením a dřevěným obložením stropu">
+      <picture>
+        <source media="(min-aspect-ratio: 2/1)"
+                srcset="img/web/hero-wide-1200.jpg 1200w, img/web/hero-wide-2000.jpg 2000w, img/web/hero-wide-3200.jpg 3200w"
+                sizes="(max-width: 900px) 100vw, 50vw">
+        <img src="img/web/hero-1100.jpg"
+             srcset="img/web/hero-700.jpg 700w, img/web/hero-1100.jpg 1100w, img/web/hero-1500.jpg 1500w"
+             sizes="(max-width: 900px) 100vw, 50vw"
+             width="1100" height="1375" fetchpriority="high" decoding="async"
+             data-alt-cs="Dům Apartmánů Fialka se zasněženou střechou, cesta a zasněžený svah v zimním slunci"
+             data-alt-en="The Apartmány Fialka house with a snow-covered roof, the road and a snowy slope in winter sun"
+             alt="Dům Apartmánů Fialka se zasněženou střechou, cesta a zasněžený svah v zimním slunci">
+      </picture>
     </div>
 
     <ul class="hero-facts">

@@ -9,13 +9,22 @@ mkdir -p "$OUT"
 Q=76
 
 # --- role crops -------------------------------------------------------------
-# hero: 4:5 portrait from the bedroom (violet bedding, wood, winter light)
-# (cropped into the room so the beds, not the ceiling, lead the frame)
-convert img/20251228_092512.jpg -auto-orient -crop 1600x2000+1200+600 +repage \
+# hero: 4:5 portrait of the house from the approach road in winter sun
+# (cropped to the house, the snowy bank and the road; sky and sun kept above the roof)
+convert img/20251228_103357.jpg -auto-orient -crop 2400x3000+1300+0 +repage \
   -resize 1500x1875 -strip -interlace Plane -sampling-factor 4:2:0 -quality "$Q" "$OUT/hero-1500.jpg"
 for w in 700 1100; do
   convert "$OUT/hero-1500.jpg" -resize "${w}x" \
     -strip -interlace Plane -quality "$Q" "$OUT/hero-$w.jpg"
+done
+
+# hero (wide): 2:1 from the wider frame, for viewports at 2:1 and above
+# (house and sun held in the central band; the utility cabinet at the right is cut)
+convert img/20251228_103353.jpg -auto-orient -crop 3480x1740+0+400 +repage \
+  -resize 3200x1600 -strip -interlace Plane -sampling-factor 4:2:0 -quality "$Q" "$OUT/hero-wide-3200.jpg"
+for w in 1200 2000; do
+  convert "$OUT/hero-wide-3200.jpg" -resize "${w}x" \
+    -strip -interlace Plane -quality "$Q" "$OUT/hero-wide-$w.jpg"
 done
 
 # about: 4:5 portrait from the living room

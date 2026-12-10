@@ -227,7 +227,8 @@ Numerals that change (lightbox counter) are `tabular-nums`. Sentence case throug
   pinned to the same edge with `--edge`, so hero and page share one left line.
 - **Hero** — two columns, 1fr / 1fr: copy on paper, photograph bled to the right and bottom edge of
   the viewport, `min(100svh - header, 860px)` tall. A hairline facts strip closes the copy column.
-  Under 900px the hero stacks: copy, full-bleed photo, facts.
+  Under 900px the hero stacks: copy, full-bleed photo, facts. From 2:1 viewports up, the photo
+  swaps to a 2:1 crop of the approach road (`hero-wide-*`) so the sun stays in frame on ultrawides.
 - **Sections** — `clamp(72px, 9vw, 128px)` block padding. Heading first, always; more space above a
   heading than below it; no decorative kicker, no section numbering.
 - **Gallery** — six explicit rows on a 12-column fraction grid (7/5, 4/4/4, 5/7, 7/5, 4/4/4, 1/1)
